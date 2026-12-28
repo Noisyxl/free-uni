@@ -11,7 +11,7 @@ You get the knowledge, not a diploma. This is an independent site and no univers
 1. The visitor pastes a link to any X post.
 2. The visitor follows the account in `FOLLOW` (in `data.js`).
 
-The AI Camp tab has its own lock. Anybody can open the tab and look. The first click on a course, a link or "Start step 1" asks for a post link again. Who already followed does not have to follow twice.
+The AI Camp tab has its own lock. Before it is open a visitor sees only the first screen: the companies, the pay and "Start step 1". There is nothing to scroll to. "Start step 1" asks for a post link. Who already followed does not have to follow twice.
 
 - Direct link to the tab: `https://YOUR-DOMAIN/ai-camp`
 - To accept only one post there, put its link in `POST_AI` (in `data.js`).
