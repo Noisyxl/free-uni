@@ -11,6 +11,11 @@ You get the knowledge, not a diploma. This is an independent site and no univers
 1. The visitor pastes a link to any X post.
 2. The visitor follows the account in `FOLLOW` (in `data.js`).
 
+The AI companies tab has its own lock. Anybody can open the tab and look. The first click on a course, a link or "Start step 1" asks for a post link again. Who already followed does not have to follow twice.
+
+- Direct link to the tab: `https://YOUR-DOMAIN/ai`
+- To accept only one post there, put its link in `POST_AI` (in `data.js`).
+
 Without X keys the site opens when the visitor comes back from X. That does not prove the follow.
 
 ## Turn on the real follow check (Vercel)
@@ -28,8 +33,9 @@ If X does not answer, the visitor is let in.
 ## Files
 
 - `index.html`: the page. `data.js`: all classes, books, prices and links. `shelf.js`: the 3D book shelf (built with three.js, MIT license).
+- `ai.js`: the AI companies tab with its courses, books, documentation, code and links. `p/ai-*.webp`, `logos.webp`: its pictures. `ai/index.html`: the short address `/ai`.
 - `banner.webp`, `p/`: the banner and the pictures of the universities. `things.webp`: the falling books and caps.
 
 ## Credits
 
-Names and logos of the universities belong to them.
+Names and logos of the universities and companies belong to them. This site is independent.
