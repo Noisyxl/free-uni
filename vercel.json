@@ -1,0 +1,4 @@
+{
+  "redirects": [{ "source": "/ai", "destination": "/ai-camp", "permanent": false }],
+  "rewrites": [{ "source": "/ai-camp", "destination": "/index.html" }]
+}
