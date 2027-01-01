@@ -1,7 +1,3 @@
-// FOLLOW: the X account a visitor has to follow (no @). Change it here and in lib/x.js (or set FOLLOW in Vercel).
-const FOLLOW='noisyb0y1';
-// POST_AI: the X post that opens the AI Camp tab. Empty: any X post link works.
-const POST_AI='';
 // universities: id, name, colour, price for one year (official 2026-27 list price for a student from abroad), what it is best for.
 // The first 8 are on the page in the order of the banner. The last 4 only give some classes to the plans.
 const UNIS=[
